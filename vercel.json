@@ -1,4 +1,21 @@
 {
   "cleanUrls": true,
-  "trailingSlash": true
+  "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/reels",
+      "destination": "https://farostudio.design/reels/",
+      "permanent": true
+    },
+    {
+      "source": "/reels/",
+      "destination": "https://farostudio.design/reels/",
+      "permanent": true
+    },
+    {
+      "source": "/reels/:path*",
+      "destination": "https://farostudio.design/reels/:path*",
+      "permanent": true
+    }
+  ]
 }

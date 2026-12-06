@@ -65,6 +65,8 @@ for (const p of PAGES) {
   if (waText) h = h.replace(/(class="[^"]*js-wa[^"]*" href=")[^"]*/g, '$1' + wa(waText));
   // Internal links to their Spanish twins.
   h = h.replace(/href="(\/[^"#?]*)"/g, (all, u) => LINKS[u] ? 'href="' + LINKS[u] + '"' : all);
+  // Villa Reels lives on Faro Studio now; send Spanish readers to its Spanish page.
+  h = h.split('href="https://farostudio.design/reels/"').join('href="https://farostudio.design/es/reels/"');
   // Toggle starts on Spanish.
   h = h.replace('class="lang-opt active" id="btnEN"', 'class="lang-opt" id="btnEN"')
        .replace('class="lang-opt" id="btnES"', 'class="lang-opt active" id="btnES"')
