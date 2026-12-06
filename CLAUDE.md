@@ -83,4 +83,4 @@ Guides follow a four-movement, time-based spine that mirrors the guest's own jou
 
 ## Founder context
 
-Trevor: host in Puerto Escondido, lives at Casa Las Nubes (the flagship example guide, also a real home used for Sacred Journeys gatherings). WhatsApp for all contact/referral buttons: +52 954 206 1152. The current goal is cash flow now and a few real clients — prove the concept, get testimonials, learn what the build really takes. The bigger vision (a referral network with town-wide discounts like That SHRED Life's model, a possible scalable agency) can come later if it wants to. Don't over-engineer for scale yet.
+Trevor: host in Puerto Escondido, lives at Casa Las Nubes (the flagship example guide, also a real home used for Sacred Journeys gatherings). WhatsApp for all contact/referral buttons: +52 221 432 0548. The current goal is cash flow now and a few real clients — prove the concept, get testimonials, learn what the build really takes. The bigger vision (a referral network with town-wide discounts like That SHRED Life's model, a possible scalable agency) can come later if it wants to. Don't over-engineer for scale yet.

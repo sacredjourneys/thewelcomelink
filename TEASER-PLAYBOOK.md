@@ -46,7 +46,7 @@ How to build it (reproducible recipe):
 6. **Upside section — softened and DEMOTED below the arrival proof.** Headline "A little extra, too" (never "Earn more / Profit from day one"). Frame add-ons as a natural side effect, not an ROI promise. Cards can include: stocked welcome fridge, early check-in / late checkout ("sell the hours you already have" — keep this line, it's specific and good), airport pickup, curated experiences. Keep it light. Money is a byproduct, the welcome is the point.
 
 7. **Closing with two buttons, unequal weight:**
-   - Primary (loud, full button): WhatsApp "Let's talk" to +52 954 206 1152, prefilled with a message referencing the specific property preview.
+   - Primary (loud, full button): WhatsApp "Let's talk" to +52 221 432 0548, prefilled with a message referencing the specific property preview.
    - Secondary (quiet text link, smaller, not a full button): "Or see a full home I've built a guide for →" linking to https://thewelcomelink.com/casa-las-nubes/
    - If the two are visually equal, intent splits and people browse instead of messaging. Primary loud, secondary soft.
 

@@ -41,7 +41,7 @@ function renderI18n(html, dict) {
   return out + html.slice(last);
 }
 const esc = s => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;');
-const wa = text => 'https://wa.me/529542061152?text=' + encodeURIComponent(text);
+const wa = text => 'https://wa.me/522214320548?text=' + encodeURIComponent(text);
 
 for (const p of PAGES) {
   let h = fs.readFileSync(path.join(root, p.src), 'utf8');
